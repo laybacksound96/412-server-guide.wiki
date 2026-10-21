@@ -1,4 +1,5 @@
 - [[Home]]
 - [[업데이트 내역|업데이트-내역]]
+- [[접속 문제 해결|접속-문제-해결]]
 - [서버 안내](https://laybacksound96.github.io/412-server-guide/)
 - [모드 가이드](https://laybacksound96.github.io/412-server-guide/mods.html)
